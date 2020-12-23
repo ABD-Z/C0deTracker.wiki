@@ -1,7 +1,7 @@
 # Welcome to C0deTracker wiki!
 
-1. Writing a song
-   * Defining the parameters of the song
+1. [Writing a song](https://github.com/ABD-Z/C0deTracker/wiki/1.-Writing-a-song)
+   * [Defining the parameters of the song](https://github.com/ABD-Z/C0deTracker/wiki/1.1.-Defining-the-parameters-of-the-song)
    * Creating instruments
    * Typing song's instruction in song's patterns
    * Overview on effects
