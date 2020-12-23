@@ -10,7 +10,7 @@ This is the most basic type of oscillator. PSG is defined by :
 * the amplitude envelope of the sound in ADSR (Attack Decay Sustain Release)
 
 ### Basic waveforms
-There is six basic waveforms enumerated in `C0deTracker::Waveforms` supported by oscillators : sinus, square, triangle, saw and two different white noises. ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Waveforms.svg/350px-Waveforms.svg.png)
+There is six basic waveforms enumerated in `C0deTracker::Waveforms` supported by oscillators : sinus, square, triangle, saw and two different white noises. <br/>![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Waveforms.svg/350px-Waveforms.svg.png)
 <br/>
 White noise is in fact the fractionnal part of a sinus.
 
