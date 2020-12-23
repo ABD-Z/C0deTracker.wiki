@@ -17,5 +17,5 @@ White noise is in fact the fractionnal part of a sinus.
 
 
 ### Duty cycle
-The duty cycle is a floating point value that affects a slight modification on the wave form. The term duty cycle is normally only reserved for square waves. For other wave form, duty cycle is only a value modfier.
+The duty cycle is a floating point value that affects a slight modification on the wave form. The term duty cycle is normally only reserved for square waves. For other wave form, duty cycle is only a value modifier.
 
