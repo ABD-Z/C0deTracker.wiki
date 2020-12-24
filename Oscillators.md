@@ -13,9 +13,10 @@ This is the most basic type of oscillator. PSG is defined by :
 There is six basic waveforms enumerated in `C0deTracker::Waveforms` supported by oscillators : sinus, square, triangle, saw and two different white noises. <br/>![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Waveforms.svg/350px-Waveforms.svg.png)
 <br/>
 White noise is in fact the fractionnal part of a sinus.
-> BEWARE! The perception of white noises sound could differ from one sample rate to an other one.
+> BEWARE! The perception of white noise sound could differ from one sample rate to an other one.
 
 
 ### Duty cycle
 The duty cycle is a floating point value that affects a slight modification on the wave form. The term duty cycle is normally only reserved for square waves. For other wave form, duty cycle is only a value modifier.
+C0deTracker provides two oscillators for whitenoise : WHITENOISE1 and WHITENOISE2. The difference is that WHITENOISE1 divides the sinus part by the value of the duty cycle, whereas WHITENOISE2 divides the time by the value of the duty cycle. Thus, when the value of duty cycle equals 1, WHITENOISE1 and WHITENOISE2 have the same output. 
 
