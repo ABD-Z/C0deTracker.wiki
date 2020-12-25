@@ -21,7 +21,7 @@ The normalized amplitude of signals, which corresponds to the maximum, goes from
 
 ### Duty cycle
 The duty cycle is a floating point value that affects a slight modification on the wave form, and thus the perception of the sound. The term duty cycle is normally only reserved for square waves. For other wave form, duty cycle is only a value modifier.
-C0deTracker provides two distinct oscillators for white noise : WHITENOISE1 and WHITENOISE2. The difference is that WHITENOISE1 divides the sinus part by the value of the duty cycle, whereas WHITENOISE2 divides the time by the value of the duty cycle. Thus, when the value of duty cycle equals 1, WHITENOISE1 and WHITENOISE2 have the same output.
+C0deTracker provides two distinct oscillators for white noise : WHITENOISE and WHITENOISE2. The difference is that WHITENOISE divides the sinus part by the value of the duty cycle, whereas WHITENOISE2 divides the time by the value of the duty cycle. Thus, when the value of duty cycle equals 1, WHITENOISE and WHITENOISE2 have the same output.
 > BEWARE! Duty cycle must have a value between 0 and 1. Concerning square, sawtooth and triangle waveforms, value 0 of the duty cycle will generate an empty signal (always -0.5f of amplitude). Avoid also value 1 of the duty cycle for square waveforms because it will generate an infinite amplitude of 0.5f with no variations, which means no sound.
 Default duty cycle value is 0.5f.
 
