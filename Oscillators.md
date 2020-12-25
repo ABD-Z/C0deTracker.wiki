@@ -41,6 +41,7 @@ To make things a bit more interesting, we can control the variation of amplitude
 In C0deTracker, ADSR components are gathered in a structure. See `C0deTracker::ADSR`.
 > BEWARE! Negative values are unapropriate for ADSR components. Sustain value must be superior or equal to 0 and inferior or equal to 1.
 <img src="https://blog.landr.com/wp-content/uploads/2016/10/ASDR-01.jpg" width="496/1.5" height="536/1.5" align="center"/>
+
 _A good illustration to understand ADSR_
  
 
