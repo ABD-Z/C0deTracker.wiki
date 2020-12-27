@@ -4,7 +4,7 @@
    * [Defining the parameters of the song](https://github.com/ABD-Z/C0deTracker/wiki/1.1.-Defining-the-parameters-of-the-song)
    * [Creating instruments](https://github.com/ABD-Z/C0deTracker/wiki/1.2.-Creating-instruments)
    * [Preparing song's datas](https://github.com/ABD-Z/C0deTracker/wiki/1.3.-Preparing-song's-datas)
-   * Typing song's instructions
+   * [Typing song's instructions](https://github.com/ABD-Z/C0deTracker/wiki/1.4.-Typing-song's-instructions)
    * Overview on effects
    * Pattern indexing
 
