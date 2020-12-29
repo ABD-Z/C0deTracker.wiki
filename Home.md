@@ -7,7 +7,7 @@
    * [Typing song's instructions](https://github.com/ABD-Z/C0deTracker/wiki/1.4.-Typing-song's-instructions)
    * Overview on effects
 
-2. Playing a track with SFML
+2. [Playing a track with SFML](https://github.com/ABD-Z/C0deTracker/wiki/2.-Playing-a-track-with-SFML)
    * SFML audio setup
    * Getting the track and creates its channel
    * Save sounds sample in file
