@@ -9,6 +9,6 @@
 
 2. [Playing a track with SFML](https://github.com/ABD-Z/C0deTracker/wiki/2.-Playing-a-track-with-SFML)
    * [SFML audio setup](https://github.com/ABD-Z/C0deTracker/wiki/2.1.-SFML-audio-setup)
-   * Getting the track and creates its channel
+   * [Getting the track and creates its channel](https://github.com/ABD-Z/C0deTracker/wiki/2.2.-Getting-the-track-and-creates-its-channel)
    * Save sounds sample in file
    * Generating sound in real time
