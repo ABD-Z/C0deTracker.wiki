@@ -6,7 +6,6 @@
    * [Preparing song's datas](https://github.com/ABD-Z/C0deTracker/wiki/1.3.-Preparing-song's-datas)
    * [Typing song's instructions](https://github.com/ABD-Z/C0deTracker/wiki/1.4.-Typing-song's-instructions)
    * Overview on effects
-   * Pattern indexing
 
 2. Playing a track with SFML
    * SFML audio setup
