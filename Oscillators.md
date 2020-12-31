@@ -28,11 +28,48 @@ C0deTracker provides two distinct oscillators for white noise : WHITENOISE and W
 
 Here is below some examples of duty cycles for each waveform.
 
-### Square wave
+### Square waveform
 
-<img src="screenwave/square0.5dc.png" width=300 align="center"/>
+* 0.5 dc (duty cycle) : <img src="screenwave/square0.5dc.png" height = 200 align="center"/>
+
+* 0.25 dc : <img src="screenwave/square0.25dc.png" height = 200 align="center"/>
+
+* 0.75 dc : <img src="screenwave/square0.75dc.png" height = 200 align="center"/>
+
+  > Remark : a square wave with a duty cycle of 0.5 + n (n between 0 and 0.5) sounds the same as a square wave with a duty cycle of 0.5 - n. In the example above, 0.25 dc square wave sounds identically to the one of 0.75 dc. We say that 0.75 dc is a reverted 0.25 dc.
+
+### Triangle waveform
+
+* 1.0 dc : <img src="screenwave/triangle1dc.png" height = 200 align="center"/>
+
+* 0.5 dc : <img src="screenwave/triangle0.5dc.png" height = 200 align="center"/>
+
+* 0.1 dc : <img src="screenwave/triangle0.1dc.png" height = 200 align="center"/>
+
+  > Remark : the duty cycle in triangle waveform case means the percentage of a triangle shape size on a period. 1.0 dc means that the triangle shape takes 100% of a period whereas 0.1dc only 10%.
+
+### Sawtooth waveform
+
+* 1.0 dc : <img src="screenwave/saw1dc.png" height = 200 align="center"/>
+
+* 0.5 dc : <img src="screenwave/saw0.5dc.png" height = 200 align="center"/>
+
+* 0.1 dc : <img src="screenwave/saw0.1dc.png" height = 200 align="center"/>
+
+  > Remark : the duty cycle of sawtooth waveform has the same meaning of triangle one (and square one too). In this case it is the percentage of sawtooth shape size on a period.
+
+### Sinus waveform
+
+* 1.0 dc : <img src="screenwave/sinus1dc.png" height = 200 align="center"/>
+* 0.8 dc : <img src="screenwave/sinus0.8dc.png" height = 200 align="center"/>
+* 0.5 dc : <img src="screenwave/sinus0.5dc.png" height = 200 align="center"/>
+* 0.2 dc : <img src="screenwave/sinus0.2dc.png" height = 200 align="center"/>
+* 0.0 dc : <img src="screenwave/sinus0dc.png" height = 200 align="center"/>
+
+> Remark : duty cycle in sinus is a kind of freestyle. However, as in square waveforms, reverted sinus waveforms duty cycles sounds same.  In the examples above 0.2 dc sounds identical to 0.8 dc ; 0.0 dc sounds like 1.0 dc and 0.5 dc.
 
 ## Phase
+
 The phase means simply a shift applied to a signal. One famous example is sinus and cosinus. The cosinus signal is exactly like a sinus but with a phase, or shift, being a quarter, or negativ three quarters, of the period of the sinus.<br/>
 ![](http://laurentfh.free.fr/Math/premiere/Image/cos.gif)<br/>
 _Sinus in green and cosinus in red_<br/><br/>
