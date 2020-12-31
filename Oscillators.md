@@ -15,6 +15,7 @@ There is six basic waveforms enumerated in `C0deTracker::Waveforms` supported by
 _From top to bot : sinus, square, triangle, sawtooth_<br/>
 <br/>
 White noise is in fact the fractionnal part of a sinus.
+
 > BEWARE! The perception of white noise sound could differ from one sample rate to an other one.
 The normalized amplitude of signals, which corresponds to the maximum, goes from -0.5 to 0.5 .
 
@@ -23,7 +24,13 @@ The normalized amplitude of signals, which corresponds to the maximum, goes from
 The duty cycle is a floating point value that affects a slight modification on the wave form, and thus the perception of the sound. The term duty cycle is normally only reserved for square waves. For other wave form, duty cycle is only a value modifier.
 C0deTracker provides two distinct oscillators for white noise : WHITENOISE and WHITENOISE2. The difference is that WHITENOISE divides the sinus part by the value of the duty cycle, whereas WHITENOISE2 divides the time by the value of the duty cycle. Thus, when the value of duty cycle equals 1, WHITENOISE and WHITENOISE2 have the same output.
 > BEWARE! Duty cycle must have a value between 0 and 1. Concerning square, sawtooth and triangle waveforms, value 0 of the duty cycle will generate an empty signal (always -0.5f of amplitude). Avoid also value 1 of the duty cycle for square waveforms because it will generate an infinite amplitude of 0.5f with no variations, which means no sound.
-Default duty cycle value is 0.5f.
+> Default duty cycle value is 0.5f.
+
+Here is below some examples of duty cycles for each waveform.
+
+### Square wave
+
+<img src="screenwave/square0.5dc.png" width=300 align="center"/>
 
 ## Phase
 The phase means simply a shift applied to a signal. One famous example is sinus and cosinus. The cosinus signal is exactly like a sinus but with a phase, or shift, being a quarter, or negativ three quarters, of the period of the sinus.<br/>
@@ -42,8 +49,9 @@ To make things a bit more interesting, we can control the variation of amplitude
 
 In C0deTracker, ADSR components are gathered in a structure. See `C0deTracker::ADSR`.
 > BEWARE! Negative values are unapropriate for ADSR components. Sustain value must be superior or equal to 0 and inferior or equal to 1.
+
 <img src="https://blog.landr.com/wp-content/uploads/2016/10/ASDR-01.jpg" width="496/1.5" height="536/1.5" align="center"/>
 
 _A good illustration to understand ADSR_
- 
+
 
