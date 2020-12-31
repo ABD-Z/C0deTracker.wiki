@@ -77,6 +77,10 @@ In C0deTracker, a unit triangle waveform by default begins the period up at 0.5f
 The value of the phase represents the percentage of the period of the waveform. 0.5f means a shift of 50%, the half, of the period backward in time. -0.5 is the same but upward in time.
 Default phase value is 0.f.
 
+<img src="screenwave/phase.png" align="center"/>
+
+*Default triangle wave in blue and triangle wave with a phase of 0.5 in green*
+
 ## ADSR amplitude envelope
 To make things a bit more interesting, we can control the variation of amplitude over time with ADSR components : 
 * A for Attack, this is the phase when the sound fades in. The volume goes from 0 to 1.
