@@ -1,4 +1,6 @@
-# Welcome to C0deTracker wiki!
+# Welcome to C0deTracker wiki! (*outdated!*)
+
+This wiki is outdated, it needs rewriting as a whole. If you want to know how to make a track to get a good idea, run and check example files.
 
 1. [Writing a song](https://github.com/ABD-Z/C0deTracker/wiki/1.-Writing-a-song)
    * [Defining the parameters of the song](https://github.com/ABD-Z/C0deTracker/wiki/1.1.-Defining-the-parameters-of-the-song)
